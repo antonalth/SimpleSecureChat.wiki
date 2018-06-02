@@ -1,5 +1,5 @@
 # Client
-Information on configuring and building the client
+Information on configuring the client
 ## Configuring Basics
 Most of the configuration for the client can be done by editing the settings.h file (located at 'client/headers/settings.h'). The actual settings are represented as #define statements like the following:
 
@@ -75,3 +75,4 @@ This is a toggle-able setting. If defined, SSC will spawn an update thread to re
     #define SSC_UPDATE_INTERVAL 1000
 
 This setting is only applicable if SSC_UPDATE_THREAD is defined. It defines the interval between updates in ms. The larger this number, the longer it takes to update. A recommeneded value is 1000ms (1s).
+
