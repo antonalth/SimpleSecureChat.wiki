@@ -4,4 +4,4 @@
 Client: 
 [Configuring the Client](https://github.com/kping0/SimpleSecureChat/wiki/Client-Configuration) || [Building the Client](https://github.com/kping0/SimpleSecureChat/wiki/Client-Building)
 
-Server: [Configuring the Server](https://github.com/kping0/SimpleSecureChat/wiki/Server-Configuration) || [Building the Server](https://github.com/kping0/SimpleSecureChat/wiki/Server-Building)
+Server: [Configuring the Server](https://github.com/kping0/SimpleSecureChat/wiki/Server-Configuration) || [Building the Server](https://github.com/kping0/SimpleSecureChat/wiki/Server-Building) || [Server Control](https://github.com/kping0/SimpleSecureChat/wiki/Server-Control)
