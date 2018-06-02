@@ -1,5 +1,4 @@
-# Client
-Information on configuring the client
+# Client Configuration
 ## Configuring Basics
 Most of the configuration for the client can be done by editing the settings.h file (located at 'client/headers/settings.h'). The actual settings are represented as #define statements like the following:
 
