@@ -22,4 +22,4 @@ To build the server, run
 
     make
 
-This builds the binary SSCServer. View click [[here]](https://github.com/kping0/SimpleSecureChat/wiki/Server-Control) to read about starting the server.
+This builds the binary SSCServer. Click [[here]](https://github.com/kping0/SimpleSecureChat/wiki/Server-Control) to read about starting the server.
