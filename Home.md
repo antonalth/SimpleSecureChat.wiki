@@ -3,3 +3,5 @@
 
 Client: 
 [Configuring the Client](https://github.com/kping0/SimpleSecureChat/wiki/Client-Configuration) || [Building the Client](https://github.com/kping0/SimpleSecureChat/wiki/Client-Building)
+
+Server: 
