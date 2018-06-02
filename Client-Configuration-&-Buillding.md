@@ -18,7 +18,7 @@ Toggle On:
 Now that the basics are out of the way lets look at the actual settings.
 
 ## Configuration Settings
-### NOTE: By default SSC is configured to work well, changing these settings will change the way SSC handles things.
+### NOTE: By default SSC is configured to work well, changing these settings will change SSC. It is recommended to backup the settings.h file before changing anything.
 
 ### DEBUG
 
