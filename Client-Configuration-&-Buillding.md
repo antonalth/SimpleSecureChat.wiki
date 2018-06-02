@@ -45,3 +45,31 @@ This setting determines if it should use the default server hosted by the develo
 This setting determines the name SSC looks to for your public key. By default if it is not found SSC will genererate a new public key to use at that file name.
 
 ### PRIV_KEY
+
+    #define PRIV_KEY "rsaprivatekey.pem"
+
+This setting determines the name SSC looks to for your private key. By default if it is not found SSC will genererate a new private key to use at that file name.
+
+### KEYSIZE
+
+    #define KEYSIZE 2048
+
+This setting determines the keysize (in bits) of your public/private keypair. The higher this setting is, the more secure your public key. It needs to be either 1024 / 2048 / 4096 / 8128.
+
+### DB_FNAME
+
+    #define DB_FNAME "sscdb.db"
+
+This setting changes the name SSC looks for the Sqlite Database. If SSC does not find a DB at that location, it will generate a new DB at that location.
+
+### SSC_UPDATE_THREAD
+
+    #define SSC_UPDATE_THREAD
+
+This is a toggle-able setting. If defined, SSC will spawn an update thread to retrieve new messsages from the server. If commented out, the function ssc_cli_msg_upd() in headers/cli.c will do the updates at a set interval. By default it is defined.
+
+### SSC_UDPATE_INTERVAL
+
+    #define SSC_UPDATE_INTERVAL 1000
+
+This setting is only applicable if SSC_UPDATE_THREAD is defined. It defines the interval between updates in ms. The larger this number, the longer it takes to update. A recommeneded value is 1000ms (1s).
