@@ -13,6 +13,7 @@ Getting these dependencies varies across distributions.
 
 ### Fedora
     
+    sudo yum groupinstall "Development Tools"
     sudo yum install mariadb-server mariadb-common mariadb-config mariadb-devel mariadb-libs mariadb-server-utils openssl-libs gcc make 
     
 ## Building
@@ -21,4 +22,4 @@ To build the server, run
 
     make
 
-This builds the binary SSCServer. To start the server, run ./server_ctl start 
+This builds the binary SSCServer. View click [here] to read about starting the server.
