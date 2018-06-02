@@ -14,7 +14,10 @@ If you do not want GUI functionality you need
     NCurses Development files
 
 Getting these dependencies varies across distributions.
-##Debian
-   
+
+## Debian
+### With GUI
     sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 libgtk-3-dev
+### Without GUI
+    sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 
 
