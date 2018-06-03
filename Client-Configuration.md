@@ -37,7 +37,7 @@ Uncommenting this will result in alot of debug information being printed to STDO
 	  #define HOST_CERT "public.pem"
     #endif /* _USE_DEFAULT_SERVER */
 
-This setting determines if it should use the default server hosted by the developers of SSC or a custom server. If commented out, you need to specify your custom server ip,port and certificate file in the HOST_NAME, HOST_PORT, and HOST_CERT definitions.
+This setting determines if it should use the default server hosted by the developers of SSC or a custom server. If commented out, you need to specify your custom server ip, port and certificate file in the HOST_NAME, HOST_PORT, and HOST_CERT definitions.
 
 ### PUB_KEY
 
