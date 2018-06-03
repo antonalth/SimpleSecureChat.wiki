@@ -12,8 +12,8 @@ To stop the server run:
      ./server_ctl stop
      ./server_ctl STOP
 
-### Reading the log
-To read the log run:
+### Reading/Watching the log
+To get a stream of the latest log entries run:
 
      ./server_ctl log
 
