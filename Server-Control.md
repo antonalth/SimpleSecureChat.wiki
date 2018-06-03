@@ -17,5 +17,10 @@ To read the log run:
 
      ./server_ctl log
 
+To view the full logfile, you can also run:
+
+     cat SSCServer.log
+     less SSCServer.log
+
 
      
