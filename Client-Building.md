@@ -30,7 +30,8 @@ To build the CLI version of SSC you need:
 Getting these dependencies varies across distributions.
 
 ### Debian
-sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 
+
+    sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 
 
 ### Building
 To build the CLI version, run
