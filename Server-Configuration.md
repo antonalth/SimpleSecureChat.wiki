@@ -97,14 +97,7 @@ Toggle-able setting. If defined, heap allocation is secure against possible 0-da
 
     //#define SSCS_CLIENT_FORK
 
-Toggle-able setting. If defined -> SSC forks for every client. Better Security, worse performance. Cannot be defined with SSCS_CLIENT_THREAD at the same time.
-
-### SSCS_CLIENT_THREAD
-
-    #define SSCS_CLIENT_THREAD
-
-Toggle-able setting. If defined -> SSC spawns a new thread for every client. Better performance. Cannot be defined with SSCS_CLIENT_FORK at the same time.
-
+Toggle-able setting. If defined -> SSC forks for every client. Better Security, worse performance. If not defined, SSC will spawn a thread for each client, resulting in less memory overhead.
 
 
 
