@@ -12,3 +12,5 @@
  [Building the Server](https://github.com/kping0/SimpleSecureChat/wiki/Server-Building)
  
  [Server Control](https://github.com/kping0/SimpleSecureChat/wiki/Server-Control)
+## Miscellaneous
+ [Heap Management & Overflow Protection](https://github.com/kping0/SimpleSecureChat/wiki/Protected-Heap-Allocation-Functions)
