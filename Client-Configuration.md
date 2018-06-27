@@ -41,5 +41,5 @@ This setting is only applicable if SSC_UPDATE_THREAD is defined. It defines the 
 
     #define SSC_GUI
 
-This setting enables you to choose between a gui&cli when starting ssc. if commented out, ssc will start into the cli directly
+This setting enables you to choose between a gui&cli when starting ssc. If commented out, ssc will start into the cli directly
 
