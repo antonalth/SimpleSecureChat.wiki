@@ -12,30 +12,20 @@ Getting these dependencies varies across distributions.
 ### Debian
     sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 libgtk-3-dev
 
+
+### CLI
+To build the CLI version, comment out SSC_GUI in the include/settings.h file:
+
+    /* settings.h */
+    //SSC_GUI
+
 ### Building
 To build the GUI/CLI version, run
 
-    make
+    ./configure && make && sudo make install 
 
-This builds the binary 'SSCClient'. You have successfully built the Client.
 
-## CLI Build
-### Dependencies
-To build the CLI version of SSC you need:
+## Running the client
+To run the client, open a bash and run
 
-    OpenSSL Development files
-    SQLite 3 Development files
-    NCurses Development files
-
-Getting these dependencies varies across distributions.
-
-### Debian
-
-    sudo apt-get install make build-essential git gcc libssl-dev libsqlite3-dev libncurses5-dev libncurses5 sqlite3 
-
-### Building
-To build the CLI version, run
-
-    make cli
-
-This builds the binary 'SSCClient_cli'. You have successfully build the Client.
+    ssc_client
